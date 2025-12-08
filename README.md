@@ -2,7 +2,7 @@
 
 A cross-platform desktop app that lets non-technical documentation maintainers easily create, open, and share portable Markdown-based documents.
 
-Docufier makes Markdown docs behave like PDFs for technical or project manuals — simple to generate, simple to read, no setup required.
+Docufier makes Markdown docs behave like PDFs for technical or project manuals, simple to generate, simple to read, no setup required.
 
 ## Features
 
